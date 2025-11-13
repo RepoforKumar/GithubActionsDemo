@@ -1,0 +1,18 @@
+#The Keys are given by github actions.
+name: Run Linux Commands
+on: workflow_dispatch
+jobs:
+  job1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run a one-line script
+        run: echo Hello, world!
+
+  
+  job2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run a multi-line script
+        run: |
+          hostname -Harish
+          echo test, and deploy your project.
