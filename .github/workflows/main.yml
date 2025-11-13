@@ -14,5 +14,5 @@ jobs:
     steps:
       - name: Run a multi-line script
         run: |
-          hostname -Harish
+          hostname -s
           echo test, and deploy your project.
